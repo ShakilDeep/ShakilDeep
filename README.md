@@ -1,6 +1,6 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="portrait_dark.svg"><img width="340" alt="ASCII art portrait" src="portrait_light.svg"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="info_dark.svg"><img width="461" alt="Software engineer, 21+ years in AI and data science" src="info_light.svg"></picture>
+  <img width="340" alt="Photo of Shakil Uddin" src="photo.jpg">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="info_dark.svg?v=05e5f4b5"><img width="461" alt="Software engineer, 21+ years in AI and data science" src="info_light.svg?v=e32b0d27"></picture>
 </p>
 
 ## About me
