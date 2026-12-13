@@ -1,7 +1,7 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
-  <img alt="Profile card: software engineer, 21+ years in AI and data science" src="light_mode.svg">
-</picture>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="portrait_dark.svg"><img width="340" alt="ASCII art portrait" src="portrait_light.svg"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="info_dark.svg"><img width="461" alt="Software engineer, 21+ years in AI and data science" src="info_light.svg"></picture>
+</p>
 
 ## About me
 
